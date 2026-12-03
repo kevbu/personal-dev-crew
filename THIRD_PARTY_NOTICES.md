@@ -6,7 +6,7 @@ This plugin redistributes skills from the projects below. Each keeps its origina
 |---|---|---|
 | `frontend-design` | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0, full text in [`skills/frontend-design/LICENSE.txt`](skills/frontend-design/LICENSE.txt) |
 | `ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT |
-| `spec-writer`, `implementation`, `qa-engineer`, `codebase-review`, `ship`, `docs`, `prep`, `adjust`, `indie-agent` | [devshop-software/crew](https://github.com/devshop-software/crew) | MIT |
+| `spec-writer`, `implementation`, `qa-engineer`, `codebase-review`, `ship-pr` (upstream: `ship`), `docs`, `prep`, `adjust`, `indie-agent` | [devshop-software/crew](https://github.com/devshop-software/crew) | MIT |
 
 Skills may be modified from their upstream versions (for example, plugin-relative paths via `${CLAUDE_SKILL_DIR}`).
 

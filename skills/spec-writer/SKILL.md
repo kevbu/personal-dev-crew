@@ -31,14 +31,14 @@ Take whatever was passed as the requirements source: a brief, a free-text descri
 | Key             | Used by                 |
 | --------------- | ----------------------- |
 | `workflow-dir`  | spec-writer, all skills |
-| `test-cmd`      | implementation, ship    |
-| `lint-cmd`      | implementation, ship    |
-| `build-cmd`     | implementation, ship    |
+| `test-cmd`      | implementation, ship-pr |
+| `lint-cmd`      | implementation, ship-pr |
+| `build-cmd`     | implementation, ship-pr |
 | `e2e-cmd`       | qa-engineer             |
 | `e2e-framework` | qa-engineer             |
 | `tdd`           | implementation          |
-| `branch-prefix` | ship                    |
-| `base-branch`   | ship                    |
+| `branch-prefix` | ship-pr                 |
+| `base-branch`   | ship-pr                 |
 
 3. If the `## Workflow Config` section doesn't exist, **stop and warn the user**: "No Workflow Config found in CLAUDE.md. Run `/adjust` to set up the project for this workflow."
 

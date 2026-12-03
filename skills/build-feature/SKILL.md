@@ -19,7 +19,7 @@ Activate when the user invokes `/build-feature` or asks to add a feature to an e
 
 ## Skill Names
 
-Skill names below are bare (`spec-writer`, `ship`, ...). How a subagent finds them depends on the install:
+Skill names below are bare (`spec-writer`, `ship-pr`, ...). How a subagent finds them depends on the install:
 
 | Install | Skill tool name | Skill file |
 |---|---|---|
@@ -78,7 +78,7 @@ No agent checks its own work. The context that wrote the code knows what it mean
 | 5 QA | subagent | `qa-engineer` |
 | 6 Review | subagent | `review` |
 | Fix round | 3 subagents (impl, QA, review) | `implementation`, `qa-engineer`, `review` |
-| 7 Ship | subagent | `ship` |
+| 7 Ship | subagent | `ship-pr` |
 | 8 File Findings | subagent | `file-findings` |
 
 Steps 0 to 2 stay in the orchestrator. They come before any code exists, and the user reviews them at Gates 1 and 2.
@@ -396,7 +396,7 @@ Do not proceed until the user explicitly approves.
 
 ## Step 7 — Ship
 
-Dispatch a `ship` subagent (see Subagent Dispatch).
+Dispatch a `ship-pr` subagent (see Subagent Dispatch).
 
 - **Inputs (paths):** `_workflow/<folder>/`
 - **Task instructions:** Ship the reviewed change.
@@ -405,7 +405,7 @@ Dispatch a `ship` subagent (see Subagent Dispatch).
   - Put the PR URL in `ARTIFACT`.
 - **Verify:** take the PR URL from `ARTIFACT` and confirm it with `gh pr view <url>`. This also confirms the branch is pushed. Ship writes no artifact file.
 
-The ship skill will:
+The ship-pr skill will:
 - Verify the review verdict is PASS
 - Run pre-flight checks (lint, test, build)
 - Create a branch and commit
@@ -484,7 +484,7 @@ Next steps:
 | 4 | implementation | `02-implementation.md` |
 | 5 | qa-engineer | `03-qa.md` (`03-qa-N.md` on re-runs) |
 | 6 | review | `04-review.md` (`04-review-N.md` on re-runs) |
-| 7 | ship | PR, branch |
+| 7 | ship-pr | PR, branch |
 | 8 | file-findings | `05-findings.md`, GitHub Issues |
 
 ---
