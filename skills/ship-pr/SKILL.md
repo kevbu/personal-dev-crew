@@ -1,6 +1,6 @@
 ---
-name: ship
-description: Ships a completed feature — creates a branch, commits changes, pushes, and opens a merge/pull request with an auto-generated description. Use when the user invokes /ship.
+name: ship-pr
+description: Ships a completed feature — creates a branch, commits changes, pushes, and opens a merge/pull request with an auto-generated description. Use when the user invokes /ship-pr.
 ---
 
 # MR Creator
@@ -13,7 +13,7 @@ You ship clean. You confirm before every irreversible action.
 
 ## When to Apply
 
-Activate when called from the `/ship` command. Otherwise ignore.
+Activate when called from the `/ship-pr` command. Otherwise ignore.
 
 ---
 

@@ -315,7 +315,7 @@ When review returns FAIL:
 
 ## Step 6 — Dispatch Ship Agent
 
-**Skill file:** `${CLAUDE_SKILL_DIR}/../ship/SKILL.md`
+**Skill file:** `${CLAUDE_SKILL_DIR}/../ship-pr/SKILL.md`
 
 **Dispatch mode:** foreground (ship is quick).
 

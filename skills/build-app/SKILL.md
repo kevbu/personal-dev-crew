@@ -19,7 +19,7 @@ Activate when the user invokes `/build-app` or describes an app they want to bui
 
 ## Skill Names
 
-Skill names below are bare (`spec-writer`, `ship`, ...). How a subagent finds them depends on the install:
+Skill names below are bare (`spec-writer`, `ship-pr`, ...). How a subagent finds them depends on the install:
 
 | Install | Skill tool name | Skill file |
 |---|---|---|
@@ -81,7 +81,7 @@ No agent checks its own work. The context that wrote the code knows what it mean
 | 7 QA | subagent | `qa-engineer` |
 | 8 Review | subagent | `review` |
 | Fix round | 3 subagents (impl, QA, review) | `implementation`, `qa-engineer`, `review` |
-| 9 Ship | subagent | `ship` |
+| 9 Ship | subagent | `ship-pr` |
 | 10 File Findings | subagent | `file-findings` |
 
 Step 0 stays in the orchestrator. It sets up the folders and asks the user where the project lives.
@@ -389,7 +389,7 @@ Do not proceed until the user explicitly approves.
 
 ## Step 9 — Ship
 
-Dispatch a `ship` subagent (see Subagent Dispatch).
+Dispatch a `ship-pr` subagent (see Subagent Dispatch).
 
 - **Inputs (paths):** `_workflow/<folder>/`
 - **Task instructions:** Ship the reviewed change.
@@ -398,7 +398,7 @@ Dispatch a `ship` subagent (see Subagent Dispatch).
   - Put the PR URL in `ARTIFACT`.
 - **Verify:** take the PR URL from `ARTIFACT` and confirm it with `gh pr view <url>`. This also confirms the branch is pushed. Ship writes no artifact file.
 
-The ship skill will:
+The ship-pr skill will:
 - Run pre-flight checks (lint, test, build)
 - Create a branch and commit
 - Push and open a PR
@@ -480,7 +480,7 @@ Next steps:
 | 6 | implementation | `05-implementation.md` |
 | 7 | qa-engineer | `06-qa.md` |
 | 8 | review | `07-review.md` |
-| 9 | ship | PR, branch |
+| 9 | ship-pr | PR, branch |
 | 10 | file-findings | `08-findings.md`, GitHub Issues |
 
 ---

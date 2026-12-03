@@ -236,7 +236,7 @@ Present:
 5. Any deviations or unmet acceptance criteria
 6. The path to `02-implementation.md`
 
-Do **not** create any git commits. Leave that to the user or the ship skill.
+Do **not** create any git commits. Leave that to the user or the ship-pr skill.
 
 ---
 

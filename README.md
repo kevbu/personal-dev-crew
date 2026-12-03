@@ -42,7 +42,7 @@ Every push to `main` is a new version (the plugin has no pinned `version`, so Cl
 Old copies in `~/.claude/skills/` win over the plugin for the bare name (`/spec-writer` runs the old copy) and never receive updates. Delete them after installing the plugin:
 
 ```bash
-cd ~/.claude/skills && rm -rf adjust backend-engineer build-app build-feature codebase-review devops-engineer docs file-findings frontend-design implementation indie-agent patterns-refactor prep product-manager qa-engineer review ship spec-writer tech-lead ui-ux-pro-max work-backlog
+cd ~/.claude/skills && rm -rf adjust backend-engineer build-app build-feature codebase-review devops-engineer docs file-findings frontend-design implementation indie-agent patterns-refactor prep product-manager qa-engineer review ship ship-pr spec-writer tech-lead ui-ux-pro-max work-backlog
 ```
 
 Check first that none of these folders holds your own edits you want to keep.
@@ -71,7 +71,7 @@ cd personal-dev-crew
 | `implementation` | Feature implementation | [devshop/crew](https://github.com/devshop-software/crew) | `/implement` |
 | `qa-engineer` | E2E tests, Gherkin, acceptance criteria | [devshop/crew](https://github.com/devshop-software/crew) | `/qa` |
 | `codebase-review` | Code review | [devshop/crew](https://github.com/devshop-software/crew) | `/codebase-review` |
-| `ship` | Branch, commit, PR | [devshop/crew](https://github.com/devshop-software/crew) | `/ship` |
+| `ship-pr` | Branch, commit, PR | [devshop/crew](https://github.com/devshop-software/crew) | `/ship-pr` |
 | `file-findings` | Files leftover QA/review findings as GitHub Issues | Custom | `/file-findings` |
 | `docs` | Documentation generation | [devshop/crew](https://github.com/devshop-software/crew) | `/docs` |
 | `prep` | Feature briefs for indie-agent | [devshop/crew](https://github.com/devshop-software/crew) | `/prep` |
